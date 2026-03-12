@@ -1,0 +1,1 @@
+# medicine-QR-code-generator
